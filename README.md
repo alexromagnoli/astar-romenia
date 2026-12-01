@@ -10,6 +10,12 @@ Implementação modular, incremental e 100% em Python puro do algoritmo de busca
 ![Referência](https://img.shields.io/badge/Referência-Russell_%26_Norvig-6366F1?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Concluído-22C55E?style=for-the-badge)
 
+### 📄 Documentação dos Diagramas (`docs/`)
+
+* [Arquitetura Modular](docs/arquitetura.md)
+* [Fluxograma do Algoritmo A*](docs/fluxograma_busca.md)
+* [Topologia do Grafo da Romênia](docs/grafo_romenia.md)
+
 ---
 
 ## 📖 Sobre o Projeto
